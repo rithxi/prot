@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rithvikesh Reddy — Data Analyst Portfolio</title>
+  <style>
+    :root{--accent:#1E88E5;--muted:#6b7280;--card:#ffffff;--bg:#f7fbfc}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; background:var(--bg); color:#0f172a}
+    .container{max-width:980px;margin:32px auto;padding:20px}
+    header{display:flex;gap:20px;align-items:center}
+    .avatar{width:96px;height:96px;border-radius:14px;background:linear-gradient(135deg,var(--accent),#673ab7);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:28px}
+    h1{margin:0;font-size:24px}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:2fr 1fr;gap:18px;margin-top:20px}
+    .card{background:var(--card);border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(8,22,37,0.06)}
+    h2{margin:0 0 12px;font-size:18px;color:var(--accent)}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .chip{background:#eef6ff;padding:6px 10px;border-radius:999px;font-size:13px;color:#0b2b4a}
+    .projects .project{margin-bottom:14px}
+    .meta{font-size:13px;color:var(--muted)}
+    .btn{display:inline-block;background:var(--accent);color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+    footer{margin:28px 0 40px;text-align:center;color:var(--muted);font-size:13px}
+    /* responsive */
+    @media (max-width:880px){.grid{grid-template-columns:1fr}.avatar{width:72px;height:72px;font-size:22px}}
+    .contact-list{display:flex;flex-direction:column;gap:8px}
+    .download{margin-top:10px}
+    .meta-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+    code.badge{background:#111827;color:white;padding:4px 8px;border-radius:6px;font-size:12px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">RR</div>
+      <div>
+        <h1>Rithvikesh Charan Rithvikesh Reddy</h1>
+        <p class="lead">Data Analyst • B.Tech (AI & Data Science) • Looking for Data Analyst Intern roles</p>
+        <div class="meta-list">
+          <span class="meta">📞 +91 72870 37248</span>
+          <span class="meta">✉️ <a href="mailto:2200089004AIDS@gmail.com">2200089004AIDS@gmail.com</a></span>
+          <span class="meta">🔗 <a href="https://linkedin.com/in/RITHVIKESH_REDDY" target="_blank">LinkedIn</a></span>
+          <span class="meta">🎓 KL University (B.Tech — AI & Data Science)</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <section class="card">
+          <h2>About</h2>
+          <p class="meta">I build data pipelines and ML prototypes that turn messy data into clear insights. Experienced with AWS cloud services, ETL pipelines and Python-based data workflows. Seeking a Data Analyst intern role where I can apply EDA, modeling and visualization to real-world problems.</p>
+        </section>
+
+        <section class="card projects" style="margin-top:16px">
+          <h2>Selected Projects</h2>
+
+          <div class="project">
+            <strong>Rain Prediction Model — Machine Learning</strong>
+            <div class="meta">Python, Pandas, NumPy, Matplotlib, Logistic Regression, Random Forest, Decision Trees</div>
+            <p>Built a supervised model to predict rainfall using historical weather datasets. Performed data cleaning, feature engineering and model comparison to deliver probability estimates.</p>
+          </div>
+
+          <div class="project">
+            <strong>Astrology Predictions System — AI + Web App</strong>
+            <div class="meta">Python, Web APIs, Cloud Deployment</div>
+            <p>Integrated real-time planetary API data with predictive models and deployed a web interface for personalized astrology-based insights.</p>
+          </div>
+
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <h2>Experience</h2>
+          <div class="meta">AWS Data Engineering Virtual Internship (Apr–Jun 2024)</div>
+          <ul>
+            <li>Designed and implemented ETL pipelines for structured & unstructured data.</li>
+            <li>Automated cloud workflows and data ingestion on AWS.</li>
+          </ul>
+
+          <div class="meta" style="margin-top:8px">AWS Cloud Virtual Internship (Jan–Mar 2024)</div>
+          <ul>
+            <li>Hands-on with EC2, S3, Lambda, RDS & IAM.</li>
+            <li>Built serverless applications and automated deployments.</li>
+          </ul>
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <h2>Skills</h2>
+          <div class="skills">
+            <span class="chip">Python</span>
+            <span class="chip">SQL</span>
+            <span class="chip">MySQL</span>
+            <span class="chip">MongoDB</span>
+            <span class="chip">Pandas</span>
+            <span class="chip">NumPy</span>
+            <span class="chip">Matplotlib</span>
+            <span class="chip">Seaborn</span>
+            <span class="chip">Excel</span>
+            <span class="chip">ETL Pipelines</span>
+            <span class="chip">AWS (S3, EC2, Lambda)</span>
+            <span class="chip">Git</span>
+            <span class="chip">Jupyter Notebook</span>
+          </div>
+        </section>
+
+      </main>
+
+      <aside>
+        <section class="card">
+          <h2>Quick Links</h2>
+          <div class="contact-list">
+            <a class="btn" href="#contact">Contact Me</a>
+            <a class="btn download" href="Canva_Style_Data_Analyst_Portfolio_Rithvikesh.pdf" download>Download PDF Portfolio</a>
+            <a class="btn" href="/">View Resume (PDF)</a>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <h2>Education</h2>
+          <p class="meta"><strong>B.Tech</strong> — Artificial Intelligence & Data Science<br/>KL University, Guntur</p>
+          <p class="meta" style="margin-top:8px"><strong>Diploma</strong> — Computer Engineering<br/>SVEC, Chittoor</p>
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <h2>Contact</h2>
+          <p class="meta">Prefer email or LinkedIn for quick replies.</p>
+          <p style="margin:10px 0"><strong>Email:</strong> <a href="mailto:2200089004AIDS@gmail.com">2200089004AIDS@gmail.com</a></p>
+          <p style="margin:4px 0"><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/RITHVIKESH_REDDY" target="_blank">linkedin.com/in/RITHVIKESH_REDDY</a></p>
+          <p style="margin:4px 0"><strong>Phone:</strong> +91 72870 37248</p>
+        </section>
+
+      </aside>
+    </div>
+
+    <footer>
+      <p>Made with ❤️ — Download the HTML file, place the PDF in the same folder and open in your browser to preview. To publish online, follow the GitHub Pages steps below.</p>
+      <p style="margin-top:8px">Quick deploy to GitHub Pages: <code class="badge">git init</code> <code class="badge">git add .</code> <code class="badge">git commit -m "website"</code> <code class="badge">git branch -M main</code> <code class="badge">git remote add origin &lt;your-repo-url&gt;</code> <code class="badge">git push -u origin main</code></p>
+    </footer>
+  </div>
+</body>
+</html>
